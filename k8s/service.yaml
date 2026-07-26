@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lms-app-service
+  labels:
+    app: lms-app
+spec:
+  type: ClusterIP
+  selector:
+    app: lms-app
+  ports:
+    - port: 80
+      targetPort: 8080
+      protocol: TCP
